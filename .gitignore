@@ -1,0 +1,9 @@
+# IDE and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# XAMPP/temp files
+*.log
+*.tmp
